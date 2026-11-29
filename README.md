@@ -1,4 +1,4 @@
-# Projet UrgenceNet.ma — Pipeline Big Data (EMSI 5DDSIR-G4)
+# Projet UrgenceNet.ma | Pipeline Big Data (EMSI 5DDSIR-G4)
 
 **Binôme :** Mohamed Amine Bahadi & Fatima Zahrae Moutaoukil  
 **Module :** Écosystème Big Data 2 — 5DDSIR-G04
