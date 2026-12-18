@@ -93,7 +93,7 @@ services:
     command: >
       /bin/bash -c "
       apt-get update -qq && apt-get install -y -qq python3-pip >/dev/null &&
-      pip install -q jupyterlab kafka-python &&
+      pip install -q jupyterlab kafka-python && pip install -q --no-deps graphframes==0.6 &&
       jupyter lab --ip=0.0.0.0 --port=8888 --no-browser --allow-root --NotebookApp.token='' --notebook-dir=/opt/spark/work-dir
       "
     networks:
